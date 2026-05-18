@@ -66,7 +66,7 @@ Analytics-driven project focused on:
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/ashlesha-k-1b510b37b/" target="_blank">
+<a href="https://www.linkedin.com/in/ashlesha-k-1b510b37b" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
 </a>
 
